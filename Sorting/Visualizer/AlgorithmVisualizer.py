@@ -1,6 +1,6 @@
 import random
 import matplotlib.pyplot as plt
-from Sorting import bubbleSort, selectionSort, insertionSort
+from Sorting import bubbleSort, selectionSort, insertionSort, mergeSort, quickSort
 
 def visualise(sort, name, size=20):
     numbers = random.sample(range(1, 101), size)
@@ -19,8 +19,11 @@ def visualise(sort, name, size=20):
 
 algorithms = {"1": ("Bubble Sort", bubbleSort),
               "2": ("Selection Sort", selectionSort),
-              "3": ("Insertion Sort", insertionSort)}
+              "3": ("Insertion Sort", insertionSort),
+              "4": ("Merge Sort", mergeSort),
+              "5": ("Quick Sort", quickSort)
+              } 
 
-choice = input("1 Bubble, 2 Selection, 3 Insertion: ")
+choice = input("1 Bubble, 2 Selection, 3 Insertion, 4 Merge, 5 Quick")
 name, sort = algorithms[choice]
 visualise(sort, name)
